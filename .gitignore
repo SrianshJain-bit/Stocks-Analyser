@@ -1,0 +1,9 @@
+venv/
+_pycache__/
+*.pyc
+.env
+data/*.csv
+instance
+.DS_Store
+.idea/
+.vscode/
